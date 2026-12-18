@@ -14,7 +14,7 @@ const CONFIG = {
     'Mechatronics Engineering Student',
     'Software Developer',
     'Robotics And Automation Developer',
-    'Computer Vision Enthusiast',
+    'Machine Learning Enthusiast',
     'FIRST Tech Challenge Team Lead',
   ],
   typeSpeed:   80,   // ms per character (typing)
